@@ -1,0 +1,2 @@
+C:/Users/saint/StudioProjects/Authentic/android/app/.cxx/Debug/2a64632q/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/saint/StudioProjects/Authentic/android/app/.cxx/Debug/2a64632q/x86_64/CMakeFiles/rebuild_cache.dir

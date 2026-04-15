@@ -1,0 +1,2 @@
+C:/Users/saint/StudioProjects/Authentic/android/app/.cxx/Debug/2a64632q/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/saint/StudioProjects/Authentic/android/app/.cxx/Debug/2a64632q/armeabi-v7a/CMakeFiles/rebuild_cache.dir

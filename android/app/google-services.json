@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137922160147",
+    "project_id": "authentique-1b692",
+    "storage_bucket": "authentique-1b692.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137922160147:android:5445dd4e9f52a71570c1e6",
+        "android_client_info": {
+          "package_name": "com.authentic.store.authentic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcotyH6UKJNt-opi9BtBGKBnuiI2ujAjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
